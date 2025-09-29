@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Think Fast! Trivia</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="app">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="Trivia.png" alt="Think Fast Trivia Logo" />
+    </div>
+
+    <h1> Think Fast! Trivia</h1>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="label">Score</div>
+        <div id="score" class="big">0</div>
+      </div>
+      <div class="stat">
+        <div class="label">Question</div>
+        <div id="progress" class="big">0/0</div>
+      </div>
+      <div class="stat">
+        <div class="label">Status</div>
+        <div id="status" class="big">Ready</div>
+      </div>
+    </div>
+
+    <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100">
+      <div class="bar" id="bar"></div>
+    </div>
+
+    <div class="card row">
+      <div id="startScreen" class="centered">
+        <p class="meta">Click begin to start.</p>
+        <button id="beginButton" class="primary">Begin ▶</button>
+      </div>
+
+      <!-- Question area -->
+      <div id="questionArea" class="hidden"></div>
+
+      <div class="toolbar">
+        <button id="nextButton" class="secondary" style="display:none">Next ➜</button>
+        <button id="restartButton" class="secondary" style="display:none">Restart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
